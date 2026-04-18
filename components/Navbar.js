@@ -169,7 +169,7 @@ export function Navbar() {
           width: "calc(100% - 2rem)",
           left: "50%",
           transform: "translateX(-50%)",
-          top: "50%",
+          top: "110%",
           translate: "translateY(-50%)",
         }}
       >
