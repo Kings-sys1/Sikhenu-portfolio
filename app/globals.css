@@ -5,6 +5,13 @@
   --foreground: #171717;
 }
 
+/* Completely override the hover variant */
+@variant hover {
+  &:hover {
+    @slot;
+  }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -17,6 +24,32 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+}
+
+/* Chrome, Safari, Edge */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 30px #0B1D2A inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  caret-color: #ffffff !important;
+}
+
+/* Firefox */
+input:-moz-autofill,
+textarea:-moz-autofill {
+  background-color: #0B1D2A !important;
+  color: #ffffff !important;
+}
+
+/* Keep orange focus ring on autofilled fields */
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill:focus {
+  border-color: #F97316 !important;
+  outline: none !important;
 }
 
 body {
