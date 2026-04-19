@@ -113,96 +113,96 @@ export default function Home() {
 
   return (
     <main className="bg-[#0B1D2A]">
-{/* Hero Section */}
-<section className="min-h-screen pt-30 py-25">
-  <div id="home" className="flex items-center justify-center overflow-hidden">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 lg:pt-20 w-full">
-      <h3 className="text-center text-3xl md:text-7xl lg:text-6xl font-extrabold text-white mb-2 tracking-tight">
-        Hi, I'm
-      </h3>
-      
-      {/* Typing Animation Container */}
-      <div className="text-center w-full">
-        <div className="inline-block max-w-full">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight">
-            <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-2">
-              <span className="text-orange-500 whitespace-nowrap">
-                {displayFirstName}
-              </span>
-              <span className="text-white whitespace-nowrap inline-flex items-center">
-                {displayLastName}
-                {!typingComplete && (
-                  <span
-                    className={`inline-block w-[3px] h-[0.9em] bg-orange-500 ml- align-middle ${
-                      showCursor ? "opacity-100" : "opacity-0"
-                    } transition-opacity duration-100`}
-                  />
-                )}
-              </span>
+      {/* Hero Section */}
+      <section className="min-h-screen pt-30 py-25">
+        <div id="home" className="flex items-center justify-center overflow-hidden">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 lg:pt-20 w-full">
+            <h3 className="text-center text-3xl md:text-7xl lg:text-6xl font-extrabold text-white mb-2 tracking-tight">
+              Hi, I'm
+            </h3>
+            
+            {/* Typing Animation Container */}
+            <div className="text-center w-full">
+              <div className="inline-block max-w-full">
+                <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight">
+                  <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-2">
+                    <span className="text-orange-500 whitespace-nowrap">
+                      {displayFirstName}
+                    </span>
+                    <span className="text-white whitespace-nowrap inline-flex items-center">
+                      {displayLastName}
+                      {!typingComplete && (
+                        <span
+                          className={`inline-block w-[3px] h-[0.9em] bg-orange-500 ml- align-middle ${
+                            showCursor ? "opacity-100" : "opacity-0"
+                          } transition-opacity duration-100`}
+                        />
+                      )}
+                    </span>
+                  </div>
+                </h1>
+              </div>
             </div>
-          </h1>
+            
+            <div className="mt-3">
+              <p className="text-gray-400 text-center text-xl md:text-3xl max-w-2xl mx-auto leading-relaxed">
+                Web Developer
+              </p>
+            </div>
+
+            {/* Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10 w-full">
+              <button
+                onClick={() => scrollToSection("projects")}
+                className="px-10 py-3 bg-orange-500 text-white md:text-lg rounded-lg font-medium hover:bg-orange-600 transition-all duration-400 hover:scale-105 hover:shadow-lg hover:shadow-orange-500/20 w-full sm:w-auto"
+              >
+                View Projects
+              </button>
+
+              <button
+                onClick={() => scrollToSection("contact")}
+                className="px-10 py-3 relative overflow-hidden group text-orange-500 rounded-lg font-medium border-2 border-orange-500 hover:scale-105 w-full sm:w-auto"
+              >
+                <span className="relative group-hover:text-black transition-colors z-5 duration-500 md:text-lg">
+                  Contact Me
+                </span>
+                <span className="absolute left-0 top-0 h-full w-full bg-white transform scale-x-0 origin-left transition-transform duration-500 ease-in-out group-hover:scale-x-100"></span>
+              </button>
+            </div>
+          </div>
         </div>
-      </div>
-      
-      <div className="mt-3">
-        <p className="text-gray-400 text-center text-xl md:text-3xl max-w-2xl mx-auto leading-relaxed">
-          Web Developer
-        </p>
-      </div>
 
-      {/* Buttons */}
-      <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10 w-full">
-        <button
-          onClick={() => scrollToSection("projects")}
-          className="px-10 py-3 bg-orange-500 text-white md:text-lg rounded-lg font-medium hover:bg-orange-600 transition-all duration-400 hover:scale-105 hover:shadow-lg hover:shadow-orange-500/20 w-full sm:w-auto"
-        >
-          View Projects
-        </button>
+        {/* About Section */}
+        <div id="about" className="mt-30 px-6 lg:px-20 mx-auto scroll-mt-40">
+          <div className="flex items-center gap-4 mb-6">
+            <div className="w-12 h-0.5 bg-orange-500"></div>
+            <span className="text-orange-500 font-medium tracking-wide">
+              INTRODUCTION
+            </span>
+          </div>
 
-        <button
-          onClick={() => scrollToSection("contact")}
-          className="px-10 py-3 relative overflow-hidden group text-orange-500 rounded-lg font-medium border-2 border-orange-500 hover:scale-105 w-full sm:w-auto"
-        >
-          <span className="relative group-hover:text-black transition-colors z-5 duration-500 md:text-lg">
-            Contact Me
-          </span>
-          <span className="absolute left-0 top-0 h-full w-full bg-white transform scale-x-0 origin-left transition-transform duration-500 ease-in-out group-hover:scale-x-100"></span>
-        </button>
-      </div>
-    </div>
-  </div>
+          <h2 className="text-white font-bold text-4xl md:text-5xl mb-6">
+            About <span className="text-orange-500">Me</span>
+          </h2>
 
-  {/* About Section */}
-  <div id="about" className="mt-30 px-6 lg:px-20 mx-auto scroll-mt-40">
-    <div className="flex items-center gap-4 mb-6">
-      <div className="w-12 h-0.5 bg-orange-500"></div>
-      <span className="text-orange-500 font-medium tracking-wide">
-        INTRODUCTION
-      </span>
-    </div>
+          <div className="space-y-5">
+            <p className="text-gray-300 text-lg md:text-xl leading-relaxed">
+              I'm a passionate web developer specializing in building modern,
+              responsive, and user-friendly web applications.
+            </p>
 
-    <h2 className="text-white font-bold text-4xl md:text-5xl mb-6">
-      About <span className="text-orange-500">Me</span>
-    </h2>
+            <p className="text-gray-400 text-base md:text-lg leading-relaxed border-l-4 border-orange-500 pl-5 italic">
+              With expertise in frontend technologies and a keen eye for design,
+              I transform ideas into clean, functional digital experiences.
+            </p>
 
-    <div className="space-y-5">
-      <p className="text-gray-300 text-lg md:text-xl leading-relaxed">
-        I'm a passionate web developer specializing in building modern,
-        responsive, and user-friendly web applications.
-      </p>
-
-      <p className="text-gray-400 text-base md:text-lg leading-relaxed border-l-4 border-orange-500 pl-5 italic">
-        With expertise in frontend technologies and a keen eye for design,
-        I transform ideas into clean, functional digital experiences.
-      </p>
-
-      <p className="text-gray-400 text-base md:text-lg leading-relaxed">
-        I'm constantly learning and adapting to new technologies to
-        deliver exceptional results that make a difference.
-      </p>
-    </div>
-  </div>
-</section>
+            <p className="text-gray-400 text-base md:text-lg leading-relaxed">
+              I'm constantly learning and adapting to new technologies to
+              deliver exceptional results that make a difference.
+            </p>
+          </div>
+        </div>
+      </section>
 
       {/* Skills Section */}
       <section id="skills" className="px-5 lg:px-20 py-25 bg-[#0A1823]">
@@ -279,7 +279,7 @@ export default function Home() {
           <div className="bg-[#0B1D2A] flex flex-col gap-2 items-center justify-center border border-gray-200/10 rounded-xl p-8 hover:scale-105 hover:bg-[#182225] hover:border-[#3A4A3A] hover:-translate-y-1 overflow-hidden shadow-md transition-transform duration-1000 delay-300 group">
             <div>
               <Image
-                src="/Nextjs.png"
+                src="/Next.js.png"
                 alt="Next.js"
                 width={50}
                 height={50}
